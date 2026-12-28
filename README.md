@@ -44,6 +44,10 @@ open. A line with no brackets — including an empty line — is `true`.
   brackets per line, 10,800-deep nests) runs in about 0.4–0.5 s
   including Node startup; 500,000 short lines in about 0.2–0.3 s.
 
+See [NOTES.md](NOTES.md) for the edge-case details: LF-only line
+splitting, Unicode separators that are not line breaks, iterative
+deep nesting, and byte-level UTF-8 safety.
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
